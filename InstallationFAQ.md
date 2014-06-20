@@ -1,3 +1,4 @@
+For any question, please use our [google group page](https://groups.google.com/forum/#!forum/keosu)
 # I can't lauch Keosu, an page display an error 500 message
 
 Try to access to Keosu with app_dev.php in your url instead of app.php. It can help to find your problem
@@ -14,3 +15,8 @@ Usually this error appear on linux and macosx. You have to chown you keosu/app/c
 If everthing is ok, try to import manually your database.
 1. Create your database by hand
 2. Import in your database the sql file (you can find it in https://github.com/keosuofficial/keosu/releases)
+
+# A "date.timezone is not set" occured
+1. Locate your php.ini file with "php info (be carreful you can have multiple php.ini file)
+2. Find the date.timezone line
+3. 
