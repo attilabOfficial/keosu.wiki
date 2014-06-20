@@ -1,8 +1,8 @@
 # The gadgets
 
 A gadget is a basic functionality that you want to have in your application. We have already provided to you some gadget : 
-* arountMe, indicate where you are.
-* article, display an article with a picture in it.
+* _arountMe_, indicate where you are.
+* _article_, display an article with a picture in it.
 * authentication, allow your user to create an account and connect to your application.
 * calendar, create event and display then in your calendar.
 * chrono, allow you to launch a timer and stop it.
