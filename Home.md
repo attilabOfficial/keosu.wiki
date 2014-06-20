@@ -10,3 +10,7 @@ In both case you can use the procedure bellow
 
 
 Dev guide
+
+[Themes](https://github.com/keosuofficial/keosu/wiki/DevThemes)
+
+[Gadgets](https://github.com/keosuofficial/keosu/wiki/DevGadgets)
