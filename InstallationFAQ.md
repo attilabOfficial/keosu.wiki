@@ -19,4 +19,4 @@ If everthing is ok, try to import manually your database.
 # A "date.timezone is not set" occured
 1. Locate your php.ini file with "php info (be carreful you can have multiple php.ini file)
 2. Find the date.timezone line
-3. 
+3. Edit the line, it must look like date.timezone = "Europe/Paris"
