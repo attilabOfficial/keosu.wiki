@@ -17,14 +17,15 @@ date.timezone = "Europe/Paris"
 Tips you can use php -info command to locate your php.ini
 
 # Installation
-With packaged version (easy way)
+## With packaged version (easy way)
 
 Go to release page (here) and download the last ralease zip file.
 Unzip it in your apache webdir
 Move to your web/app.php with your navigator (ie http://localhost/keosu/web/app.php)
 Login : admin
 Password: lagoutte
-From sources (nerd only)
+
+## From sources (nerd only)
 
 Clone project in your apache webspace Download composer.phar
 
