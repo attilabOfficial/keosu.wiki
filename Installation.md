@@ -1,9 +1,13 @@
-Requirement
+#Installation video on windows
+[https://www.youtube.com/watch?v=ZEfEap8Z_Ww](https://www.youtube.com/watch?v=ZEfEap8Z_Ww)
+
+# Requirement
 
     PHP (Min 5.3)
     Apache (Min 2.2)
     Mysql
 
+You can donwload Wamp, Mamp or Xamp to do it easilly.
 There is a lot of documentation on the web that explains how to do it.
 
 Check that date.timezone is set in your php.ini file. For example:
@@ -11,7 +15,8 @@ Check that date.timezone is set in your php.ini file. For example:
 date.timezone = "Europe/Paris"
 
 Tips you can use php -info command to locate your php.ini
-Installation
+
+# Installation
 With packaged version (easy way)
 
 Go to release page (here) and download the last ralease zip file.
@@ -37,11 +42,8 @@ run
     php composer.phar update
     php app/console assetic:dump
 
-Test it
+# Test it
 
 Move to your web/app.php with your navigator (ie http://localhost/keosu/web/app.php)
 Login : admin
 Password: lagoutte
-Note
-
-A packaged version without command line is comming soon
