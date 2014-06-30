@@ -22,5 +22,5 @@ If everthing is ok, try to import manually your database.
 3. Edit the line, it must look like date.timezone = "Europe/Paris"
 
 # My Keosu is slow !
-Symfony is slower on Windows than on Linux. For Windows it's recommended to use Keosu in production mode for test your application (/web/app.php) and in developper mode for debug your application (/web/app_dev.php).
+Symfony is slower on Windows than on Linux. For Windows it's recommended to use Keosu in production mode for test your application (/web/app.php) and in developper mode for debug your application (/web/app_dev.php). 
 For more information: http://stackoverflow.com/questions/7741043/php5-performance-comparison-windows-and-linux
