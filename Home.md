@@ -9,7 +9,7 @@ In both case you can use the procedure bellow
 [Installation FAQ](https://github.com/keosuofficial/keosu/wiki/InstallationFAQ)
 
 
-Dev guide
+# Dev guide
 
 [Themes](https://github.com/keosuofficial/keosu/wiki/Themes-development)
 
