@@ -8,6 +8,10 @@ In both case you can use the procedure bellow
 
 [Installation FAQ](https://github.com/keosuofficial/keosu/wiki/InstallationFAQ)
 
+#Features
+
+[Available Gadget](https://github.com/keosuofficial/keosu/wiki/available gadget)
+
 
 # Dev guide
 
