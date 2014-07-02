@@ -11,6 +11,6 @@ In both case you can use the procedure bellow
 
 Dev guide
 
-[Themes](https://github.com/keosuofficial/keosu/wiki/DevThemes)
+[Themes](https://github.com/keosuofficial/keosu/wiki/Themes-development)
 
 [Gadgets](https://github.com/keosuofficial/keosu/wiki/DevGadgets)
