@@ -18,3 +18,5 @@ In both case you can use the procedure bellow
 [Themes](https://github.com/keosuofficial/keosu/wiki/Themes-development)
 
 [Gadgets](https://github.com/keosuofficial/keosu/wiki/DevGadgets)
+
+[Debug apps on your phone](https://github.com/keosuofficial/keosu/wiki/DevGadgets)
