@@ -75,7 +75,7 @@ This code :
     ]},
     { "example2" : [
         {"@attributes" : {"name" : "test2","value":"@@test@@"}}
-    }]
+    ]}
 ]}
 </code></pre>
 will add :
