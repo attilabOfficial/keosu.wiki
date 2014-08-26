@@ -4,7 +4,7 @@
     "name" : "name-of-your-package",
     "description" : "Put the description of your package here",
     "version" : "0.1",
-    "type" : "[gadget|lib|plugin]",
+    "type" : "[gadget|lib|plugin|base]",
     "param" : [
         { "name" : "pages", "type" : "collection" }
     ],
@@ -47,6 +47,7 @@ This field is required. The possible value are gadget,lib and plugin :
  * gadget, your package will appear in the list of addable gadget in keosu
  * lib, it's a list of javascript lib
  * plugin, it's a tag with can be used by other gadgets
+ * base, it's a global package for all your gadgets
 
 ### param
 This field is required if you use the type gadget or plugin. This field is used in type gadget and plugin to declare the parameters required. If your package is in type gadget, a back office will be generated.
