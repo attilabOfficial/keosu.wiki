@@ -21,9 +21,9 @@ Tips you can use php -info command to locate your php.ini
 
 Go to release page (here) and download the last ralease zip file.
 Unzip it in your apache webdir
-Move to your web/app.php with your navigator (ie http://localhost/keosu/web/app.php)
+Move to your web/app.php with your navigator (ie http://localhost/keosu/web/install/check.php)
 Login : admin
-Password: lagoutte
+Password: youChooseItDuringConfiguration
 
 ## From sources (nerd only)
 
