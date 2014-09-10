@@ -19,10 +19,14 @@ Tips you can use php -info command to locate your php.ini
 # Installation
 ## With packaged version (easy way)
 
-Go to release page (here) and download the last ralease zip file.
+Go to release page ([here](https://github.com/keosuofficial/keosu/releases)) and download the last ralease zip file.
+
 Unzip it in your apache webdir
-Move to your web/install/check.php with your navigator (ie http://localhost/keosu/web/install/check.php)
+
+Move to your **keosu/web/install/check.php** with your navigator (ie http://localhost/keosu/web/install/check.php)
+
 Login : admin
+
 Password: youChooseItDuringConfiguration
 
 ## From sources (nerd only)
