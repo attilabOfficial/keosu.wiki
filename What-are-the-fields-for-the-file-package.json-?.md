@@ -23,6 +23,9 @@
                 {"@attributes" : {"name" : "test2","value":"@@test@@"}}
             ]}
     ]}],
+    "pluginToInstall" : [
+	"cordova plugin add https://github.com/phonegap-build/PushPlugin.git"
+    ],
     "libJs" : ["jQuery.js","otherLib.js"],
     "appParam" : [
         {"name" : "test" , "type" : "text", "backOfficeOnly": 1 },
@@ -88,6 +91,9 @@ will add :
 &lt;/example&gt;
 </code></pre>
 Note : if you have a @@value@@, the framework will take a look in appParam and app, if he find "value" in the name of field, he will copy the current value in the xml
+
+### pluginToInstall
+List of the command to install plugins in a local cordova project
 
 ### libJs
 This field is optional. It's an array, the order matters. The framework will include your javascript library located in your js folder.
