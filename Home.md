@@ -26,3 +26,6 @@ In both case you can use the procedure bellow
 [Gadgets](https://github.com/keosuofficial/keosu/wiki/DevGadgets)
 
 [Debug apps on your phone](https://github.com/keosuofficial/keosu/wiki/Debug-your-app-on-your-phone)
+
+[Overide default action](https://github.com/keosuofficial/keosu/wiki/How-to-override-default-action-of-keosu-for-my-package-%3F)
+
