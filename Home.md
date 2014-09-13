@@ -8,6 +8,11 @@ In both case you can use the procedure bellow
 
 [Installation FAQ](https://github.com/keosuofficial/keosu/wiki/InstallationFAQ)
 
+#deploy/test your app
+
+[Phonegap build](https://github.com/keosuofficial/keosu/wiki/Phonegap_build)
+[Cordova](https://github.com/keosuofficial/keosu/wiki/Cordova)
+
 #Features
 
 [Available Gadget](https://github.com/keosuofficial/keosu/wiki/available gadget)
