@@ -16,6 +16,9 @@ cordova platform add android
 
 
 4)Download config.xml on Keosu
+
 5) Install all the plugins as describe in required-cordova-plugins.txt (run cordova plugin add commands)
+
 6) Dowload "Download app for Cordova" archive and unzip it in your www dir of your cordova project
+
 7) Test it, compile it, emulate it, publish it (cf http://cordova.apache.org/docs/en/3.5.0/guide_cli_index.md.html#The%20Command-Line%20Interface)
