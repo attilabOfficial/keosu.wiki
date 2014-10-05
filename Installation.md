@@ -7,14 +7,8 @@
     Apache (Min 2.2)
     Mysql
 
-You can donwload Wamp, Mamp or Xamp to do it easilly.
-There is a lot of documentation on the web that explains how to do it.
-
-Check that date.timezone is set in your php.ini file. For example:
-
-date.timezone = "Europe/Paris"
-
-Tips you can use php -info command to locate your php.ini
+You can donwload http://www.wampserver.com/, http://www.mamp.info/en/ or https://www.apachefriends.org/fr/index.html to do it easilly. (
+There is a lot of documentation on the web that explains how to do it. Just check that your php version is correct.
 
 # Installation
 ## With packaged version (easy way)
@@ -28,6 +22,7 @@ Move to your **keosu/web/install/check.php** with your navigator (ie http://loca
 Login : admin
 
 Password: youChooseItDuringConfiguration
+
 
 ## From sources (nerd only)
 
